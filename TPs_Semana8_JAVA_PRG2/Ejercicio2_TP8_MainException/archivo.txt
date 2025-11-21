@@ -1,0 +1,3 @@
+Línea 1: Este es un archivo de ejemplo
+Línea 2: Creado automaticamente
+Línea 3: Para demostrar la lectura de archivos
